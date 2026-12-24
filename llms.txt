@@ -1,0 +1,18 @@
+# Female Delusion Calculator
+
+> Estimates what share of US adults meet a set of dating standards, using Census and CDC data. Results are statistical estimates, not advice.
+
+## Calculators
+- [Female Delusion Calculator](https://www.example.com/): Free female delusion calculator built on Census and CDC data. See what share of U.S. men meet your height, income and age standards, and what to loosen.
+- [Male Delusion Calculator](https://www.example.com/male-delusion-calculator/): See what share of US women fit your standards for age, height, income and marital status, using Census and CDC figures instead of guesswork.
+- [Dating Standards Test](https://www.example.com/standards-test/): A short dating standards test with no sign-up. Sort your dealbreakers from your preferences, then see how common each one is in US data.
+
+## Statistics
+- [Dating standards statistics](https://www.example.com/statistics/): Source-checked US figures on how common popular dating standards are: height, income and both together.
+- [What percent of men are over 6 feet?](https://www.example.com/statistics/men-over-6-feet/): About 15% of US men are taller than 72.1 inches, just over 6 feet. See measured CDC figures by age and what each extra inch does to your dating pool.
+- [What percentage of men make $100K?](https://www.example.com/statistics/men-earning-100k/): 24.3% of US men with earnings made $100,000 or more in 2025. See why other sites say 17% or 31%, plus figures for 10 metro areas.
+- [How many men are 6 feet tall and make $100K?](https://www.example.com/statistics/6-feet-and-100k/): Roughly 3 to 5% of US men are over 6 feet and earn $100,000. See the math, the figure by metro area, and what loosening each filter changes.
+
+## Method
+- [How the female delusion calculator works](https://www.example.com/how-it-works/): The data, years and math behind our female delusion calculator: Census and CDC tables, what is estimated, what we assume and what it can’t tell you.
+- [About us](https://www.example.com/about/): Who runs Female Delusion Calculator, where the numbers come from and how we correct mistakes.

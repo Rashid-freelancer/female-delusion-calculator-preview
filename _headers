@@ -1,0 +1,10 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-eU8mKMP+RE/RbNWEWrI7bzp67NwHOHJN7KHZKiRsG3c='; connect-src 'self'; style-src 'sha256-DFJIkT+VGALtJKr5t3wQdV0XjFi0Pr4bElbc85CBEHY=' 'sha256-K7i4c4YbS+pGNda3oy7BRmPwdVFCkjN2m767vZPlzHk=' 'sha256-i1MalU8UkUqBMk799PmL5Wa/UXUySQf5qw93THVj/uE=' 'sha256-nxe+woILJ11qE51GcDkINZ+8KkvU/uXiqF7dd/pGGz4='; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
